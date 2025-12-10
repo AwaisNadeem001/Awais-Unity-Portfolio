@@ -62,22 +62,36 @@ Professional Unity Game Developer with experience in building and improving mobi
 ##  Other Live Projects (Optimization & Live Support)
 
 ###  Horse Racing Game
+**Game Link:** https://play.google.com/store/apps/details?id=com.frp.horse.racing.championship
+
 - Fixed AI movement and race logic bugs  
 - Improved UI flow and race progression  
 - Optimized performance for low-end Android devices  
+- Improved GamePlay
 
 ###  Stunt Car Game
+**Game Link:** https://play.google.com/store/apps/details?id=com.frp.impossible.car.stunts.racing
+
 - Vehicle control bug fixing  
 - Camera and physics stabilization  
 - Performance optimization  
 - Ads integration fixes  
 
 ###  Flight Simulator Game
+**Game Link:** https://play.google.com/store/apps/details?id=com.fnr.airplane.pilot.simulator
+
 - Flight physics bug fixes  
 - UI performance optimization  
 - Memory usage reduction  
 - Ads & monetization improvements  
 
+### Supermarket Multi Store Game
+**Game Link:** https://play.google.com/store/apps/details?id=com.fnr.multistore.supermarket.sim
+
+- Worked On Sounds 
+- UI performance optimization and Impmementation
+- Opimaztions For Mobile 
+- Ads & monetization improvements  
 ---
 
 ##  Ads & Monetization Systems
