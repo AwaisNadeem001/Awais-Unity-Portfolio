@@ -47,7 +47,7 @@ Professional Unity Game Developer with experience in building and improving mobi
 **Game Link:** [Superhero Game](https://play.google.com/store/apps/details?id=com.frp.superherogames.cardriving)
 
 ### Key Contributions:
-- Implemented **hand-to-hand fighting, shooting & super power combat**  
+- Implemented **hand-to-hand fighting with auto locking, shooting & super power combat**  
 - Developed **Enemy AI** capable of:
   - Fighting
   - Shooting
